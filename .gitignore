@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+
+# Virtual environment
+.venv/
+
+# Python build / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Large or real data (sample data in data/sample/ IS committed)
+data/raw/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

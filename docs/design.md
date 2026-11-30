@@ -1,0 +1,42 @@
+# Design Notes — trade-compliance-agent
+
+## Goal
+Turn a small Canadian manufacturer's public website and messy documents
+into product records ready for CUSMA paperwork: structured attributes with
+evidence, top-3 HS code candidates with confidence, and a list of missing info.
+The agent never makes the final call; low confidence → abstain → human broker.
+
+## Scope (v1)
+In: read public pages + PDFs · extract attributes with evidence ·
+gap detection · hierarchical HS classification (Chapter → Heading →
+Subheading) with top-3 + confidence + abstention · 3 guardrails ·
+one sync FastAPI endpoint · evaluation.
+Out: sanctions / party screening · certificates of origin ·
+any internship data · production deployment.
+v2: hybrid retrieval, more guardrails, async jobs, Streamlit UI,
+CUSMA rules-of-origin check, MCP server.
+
+## Planned tools (by phase)
+- Phase 2: fetch_page (domain allowlist), list_documents, read_pdf
+- Phase 3: search_hts (hand-written BM25 over USITC HTS)
+- Phase 4: validate_hs_code (deterministic check, not an LLM call)
+
+## Guardrails (v1)
+1. HS code must exist in the HTS
+2. Evidence quote must appear in the source document
+3. Prompt-injection defense for fetched web content
+
+## Data
+- Manufacturer docs: 1–2 public manufacturers (~15 docs) + ~5 synthetic docs
+- HTS: USITC export (CSV/JSON, public domain)
+- Ground truth: CBP CROSS rulings via ATLAS dataset (dev 50 / test 150)
+- Hand labels: 10 docs for extraction eval
+
+## Stack
+Python 3.11+ · pip + venv · Anthropic official SDK · Pydantic ·
+httpx + BeautifulSoup · pdfplumber or PyMuPDF · FastAPI · pytest.
+No LangChain / LlamaIndex.
+
+## Decision log
+- 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
+- 2026-11-29: Python + Anthropic SDK; pip + venv; sanctions screening out of scope.
