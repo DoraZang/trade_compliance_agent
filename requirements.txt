@@ -1,4 +1,5 @@
 anthropic
+pydantic
 pytest
 
 # Installs this project's own package (src/trade_compliance_agent) in editable mode
