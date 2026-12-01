@@ -24,6 +24,8 @@ CUSMA rules-of-origin check, MCP server.
 ## Guardrails (v1)
 1. HS code must exist in the HTS
 2. Evidence quote must appear in the source document
+   (Phase 4: matching must be fuzzy, not exact — OCR'd pages can contain
+   small character errors, so an exact substring check would reject valid quotes)
 3. Prompt-injection defense for fetched web content
 
 ## Data
@@ -40,6 +42,11 @@ No LangChain / LlamaIndex.
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
 - 2026-11-29: Python + Anthropic SDK; pip + venv; sanctions screening out of scope.
+- 2026-11-30: Extraction uses tool_choice auto + strict: true + system prompt
+  (forced tool_choice returns 400 on current models); error if no tool call.
+- 2026-11-30: All collected manufacturer PDFs are image-only. PDF reading =
+  pdfplumber first, Tesseract OCR fallback for pages with no text.
+  Consequence: evidence matching (guardrail 2) must be fuzzy.
 
 Schema (Pydantic, in src/trade_compliance_agent/schema.py):
 - Evidence: quote (verbatim from source), page (int)
