@@ -40,3 +40,17 @@ No LangChain / LlamaIndex.
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
 - 2026-11-29: Python + Anthropic SDK; pip + venv; sanctions screening out of scope.
+
+Schema (Pydantic, in src/trade_compliance_agent/schema.py):
+- Evidence: quote (verbatim from source), page (int)
+- Field: status Literal["found","not_stated","ambiguous"], value: str | None,
+  candidates: list[str], evidence: list[Evidence]
+  Validator rules:
+    found → value required, candidates empty, evidence >= 1
+    not_stated → value None, candidates empty, evidence empty
+    ambiguous → value None, candidates >= 2, evidence >= 1
+- MaterialComponent: component: str, material: Field
+- Dimension: name: str, value: str (as written in source), evidence: Evidence
+- ProductRecord: source_file (set by code, not LLM), manufacturer, product_name,
+  model_code, product_type, intended_use, weight (all Field),
+  materials: list[MaterialComponent], dimensions: list[Dimension]
