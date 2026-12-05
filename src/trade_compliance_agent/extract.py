@@ -168,27 +168,28 @@ def extract_product(pdf_path: Path, client: anthropic.Anthropic, model: str) -> 
     source_file = to_repo_relative(pdf_path)
     document_text = read_pdf_pages(pdf_path)
     tool = build_tool()
-
-    # TODO (you): call the API and store the result in `response`.
-    #   Use client.messages.create(...) with: model, max_tokens=MAX_TOKENS,
-    #   system=SYSTEM_PROMPT, tools=[tool], tool_choice={"type": "auto"},
-    #   and one user message whose content is build_user_message(document_text).
-    #   Don't pass a `thinking` parameter: the defaults are fine here.
-    raise NotImplementedError("TODO: messages.create call")
-    response = ...
+    response = client.messages.create(
+        model=model,
+        max_tokens=MAX_TOKENS,
+        system=SYSTEM_PROMPT,
+        tools=[tool],
+        tool_choice={"type": "auto"},
+        messages=[{"role": "user", "content": build_user_message(document_text)}]
+    )
 
     log_usage(response)
     check_stop_reason(response)
 
-    # TODO (you): find the tool_use block and store its input (a dict) in `tool_input`.
-    #   Hints:
-    #   - response.content is a list of blocks; each has a .type.
-    #     Don't assume it's content[0] (thinking blocks can come first).
-    #   - Match block.type == "tool_use" and block.name == TOOL_NAME; the data is block.input.
-    #   - If there is no such block, raise ExtractionError with a clear message
-    #     (include response.stop_reason so you can tell what happened).
-    tool_input = ...
-
+    tool_input = None
+    for block in response.content:
+        if block.type == "tool_use" and block.name == TOOL_NAME:
+            tool_input = block.input
+            break
+    if tool_input is None:
+        raise ExtractionError(
+            f"Model did not call the {TOOL_NAME} tool (stop_reason={response.stop_reason})"
+        )
+    
     extraction = parse_extraction(tool_input)
     return ProductRecord(**extraction.model_dump(), source_file=source_file)
 
