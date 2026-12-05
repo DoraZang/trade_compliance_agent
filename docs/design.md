@@ -50,6 +50,12 @@ No LangChain / LlamaIndex.
    in that header (top right), so it never reaches the model (8 of 10 docs). Options:
    preprocess the image (invert / threshold) or OCR the header strip separately.
 
+## Ideas for Phase 3 / v2
+- Self-consistency: run extraction N times; if a field's status or value disagrees
+  across runs, treat it as low confidence and abstain.
+- Scorer limitation: one output entry can match two gold items (e.g. a "Roof panels"
+  entry matches both the roof and the panel item). Fix later with one-to-one matching.
+
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
 - 2026-11-29: Python + Anthropic SDK; pip + venv; sanctions screening out of scope.
