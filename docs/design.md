@@ -69,6 +69,18 @@ No LangChain / LlamaIndex.
   for whether the rules generalize.
 - 2026-12-05: Inference is allowed for 'found' only when the quote is the
   supporting evidence (e.g. email domain).
+- 2026-12-05: OCR pipeline v2 (round 3). Second Tesseract pass on the inverted
+  page, keeping only words centred on a dark background (Gaussian blur radius 40,
+  brightness < 128); lines not already in pass 1 are appended under
+  "[Text from dark-background areas]". Pass 1 unchanged. Coverage of gold values
+  in page text 99 → 107 of 109; model codes 2 → 10 of 10; nothing lost.
+  Rejected: merging the whole inverted pass (adds body duplicates with conflicting
+  numbers), single-pass local contrast flip (lost footer email on 7 sheets),
+  cropping dark bands (crops lose context, 8/10 codes).
+  Caveats: (1) blur radius 40 was tuned on the 10 dev sheets (radius 15 failed:
+  large white letters brighten the blurred background), so Veritas must confirm
+  it generalizes. (2) Some added lines are partly garbled (e.g. "Wishbene Le ERE
+  Sct e REQUESTED NOV 2026"); no word-confidence filter for now.
 
 Schema (Pydantic, in src/trade_compliance_agent/schema.py):
 - Evidence: quote (verbatim from source), page (int)

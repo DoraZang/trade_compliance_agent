@@ -1,0 +1,610 @@
+{
+  "gold": "data/gold/extraction_gold.json",
+  "documents": [
+    {
+      "source_file": "data/raw/bayview-bench-bv-6.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table-all-options.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/beselt-self-watering-round-planter.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": false
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/modena-braille-bollard.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/modena-curved-top-waste-receptacle.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": false
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/perma-step.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "roof",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "panel",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table-all-options.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "roof",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "panel",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "found": true
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/spiral-bike-rack-sbrp-7.pdf",
+      "ocr_pipeline_version": 2,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "found": true
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "found": true
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "found": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "found": true
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "found": true
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "found": true
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "found": true
+        }
+      ]
+    }
+  ]
+}

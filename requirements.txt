@@ -1,5 +1,6 @@
 anthropic
 pdfplumber
+pillow
 pydantic
 pytesseract
 pytest
