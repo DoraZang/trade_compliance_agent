@@ -1,0 +1,126 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Perma-Step",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Perma-Step",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "found",
+    "value": "PP-STEP",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "PERMA COLLECTION - SITE ACCENTS PP-STEP",
+        "page": 1
+      }
+    ]
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Site accents",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "PERMA COLLECTION - SITE ACCENTS PP-STEP",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "weight": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "materials": [
+    {
+      "component": "Lumber",
+      "material": {
+        "status": "ambiguous",
+        "value": null,
+        "candidates": [
+          "100% Recycled Plastic (Harbour Grey)",
+          "Marine-grade (New York Green)"
+        ],
+        "evidence": [
+          {
+            "quote": "Lumber lM Harbour Grey - 100% Recycled Plastic",
+            "page": 1
+          },
+          {
+            "quote": "New York Green - Marine-grade",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Metal",
+      "material": {
+        "status": "found",
+        "value": "aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal Ml aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Length",
+      "value": "74.5 in (1892 mm)",
+      "evidence": {
+        "quote": "Length 74.5 in (1892 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Width",
+      "value": "66.875 in (1699 mm)",
+      "evidence": {
+        "quote": "Total Width 66.875 in (1699 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Height",
+      "value": "15.875 in (403 mm)",
+      "evidence": {
+        "quote": "Total Height 15.875 in (403 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/perma-step.pdf"
+}

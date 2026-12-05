@@ -1,0 +1,110 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Beselt Self Watering Round Planter",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Beselt Self Watering Round Planter",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "found",
+    "value": "BRSW-35",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "BRSW-35",
+        "page": 1
+      }
+    ]
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Round self-watering planter",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Beselt Self Watering Round Planter",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "weight": {
+    "status": "found",
+    "value": "70 lb (32 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 70 Ib (32 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "planter body",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal Pastel Orange - Marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "length",
+      "value": "35 in (889 mm)",
+      "evidence": {
+        "quote": "Length 35 in (889 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total width",
+      "value": "35 in (889 mm)",
+      "evidence": {
+        "quote": "Total Width 35 in (889 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total height",
+      "value": "21 in (633 mm)",
+      "evidence": {
+        "quote": "Total Height 21 in (633 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/beselt-self-watering-round-planter.pdf"
+}
