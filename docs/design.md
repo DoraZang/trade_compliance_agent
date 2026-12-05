@@ -61,6 +61,8 @@ No LangChain / LlamaIndex.
 - 2026-12-05: Prompt rules in round 1 were written from errors on the 10 Wishbone
   docs, so these docs are now a dev set. Veritas (January) is the held-out test
   for whether the rules generalize.
+- 2026-12-05: Inference is allowed for 'found' only when the quote is the
+  supporting evidence (e.g. email domain).
 
 Schema (Pydantic, in src/trade_compliance_agent/schema.py):
 - Evidence: quote (verbatim from source), page (int)
