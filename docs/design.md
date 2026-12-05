@@ -46,6 +46,9 @@ No LangChain / LlamaIndex.
 3. A page whose text layer holds only headers/footers (>= MIN_TEXT_CHARS) but whose
    specs are an image will skip OCR and lose the specs. Log the char count per page
    so this is easy to spot.
+4. OCR skips white-on-dark header text. On the Wishbone sheets the model code sits
+   in that header (top right), so it never reaches the model (8 of 10 docs). Options:
+   preprocess the image (invert / threshold) or OCR the header strip separately.
 
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
