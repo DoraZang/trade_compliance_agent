@@ -39,6 +39,11 @@ Python 3.11+ · pip + venv · Anthropic official SDK · Pydantic ·
 httpx + BeautifulSoup · pdfplumber or PyMuPDF · FastAPI · pytest.
 No LangChain / LlamaIndex.
 
+## Open questions
+1. "ambiguous" mixes two cases: the document contradicts itself vs. multiple
+   configurations. Decide in Phase 3 whether gap detection needs to tell them apart.
+2. Dimensions sometimes include duplicates from the description text.
+
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
 - 2026-11-29: Python + Anthropic SDK; pip + venv; sanctions screening out of scope.
