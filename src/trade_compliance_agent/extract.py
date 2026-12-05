@@ -1,7 +1,7 @@
 """Phase 1: extract one ProductRecord from one PDF with a single Claude call.
 
 Flow:
-    PDF --pdfplumber--> text with "=== Page N ===" markers
+    PDF --pdf_text.read_pdf (text layer, OCR fallback, cached)--> text with "=== Page N ===" markers
         --> Claude (one tool, strict schema, tool_choice auto)
         --> tool_use input --Pydantic--> ProductExtraction
         --> + source_file (set in code) --> ProductRecord
@@ -17,10 +17,10 @@ import sys
 from pathlib import Path
 
 import anthropic
-import pdfplumber
 from pydantic import ValidationError
 
 from trade_compliance_agent.config import REPO_ROOT, ConfigError, get_settings
+from trade_compliance_agent.pdf_text import PdfReadError, read_pdf
 from trade_compliance_agent.schema import ProductExtraction, ProductRecord
 
 log = logging.getLogger(__name__)
@@ -69,28 +69,6 @@ def to_repo_relative(pdf_path: Path) -> str:
             f"PDF must be inside the repo (e.g. data/raw/...), got: {pdf_path}"
         ) from None
     return rel.as_posix()
-
-
-def read_pdf_pages(pdf_path: Path) -> str:
-    """Extract text from every page, each preceded by an '=== Page N ===' marker."""
-    if not pdf_path.is_file():
-        raise ExtractionError(f"File not found: {pdf_path}")
-
-    parts = []
-    empty_pages = 0
-    with pdfplumber.open(pdf_path) as pdf:
-        for page_no, page in enumerate(pdf.pages, start=1):
-            text = page.extract_text() or ""
-            if not text.strip():
-                empty_pages += 1
-                log.warning("Page %d of %s has no extractable text (scanned image?)", page_no, pdf_path.name)
-            parts.append(f"=== Page {page_no} ===\n{text}")
-
-    if empty_pages == len(parts):
-        raise ExtractionError(f"No extractable text in {pdf_path.name} (is it a scanned PDF?)")
-
-    log.info("Read %s: %d page(s), %d without text", pdf_path.name, len(parts), empty_pages)
-    return "\n\n".join(parts)
 
 
 # ---------------------------------------------------------------------------
@@ -166,7 +144,7 @@ def parse_extraction(tool_input: dict) -> ProductExtraction:
 
 def extract_product(pdf_path: Path, client: anthropic.Anthropic, model: str) -> ProductRecord:
     source_file = to_repo_relative(pdf_path)
-    document_text = read_pdf_pages(pdf_path)
+    document_text = read_pdf(pdf_path).to_marked_text()
     tool = build_tool()
     response = client.messages.create(
         model=model,
@@ -212,7 +190,7 @@ def main(argv: list[str] | None = None) -> int:
         settings = get_settings()
         client = anthropic.Anthropic(api_key=settings.api_key)
         record = extract_product(args.pdf, client=client, model=settings.model)
-    except (ConfigError, ExtractionError) as err:
+    except (ConfigError, ExtractionError, PdfReadError) as err:
         log.error("%s", err)
         return 1
     except anthropic.APIError as err:

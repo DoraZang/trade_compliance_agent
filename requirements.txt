@@ -1,6 +1,7 @@
 anthropic
 pdfplumber
 pydantic
+pytesseract
 pytest
 python-dotenv
 

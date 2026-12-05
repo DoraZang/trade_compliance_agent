@@ -14,6 +14,11 @@ pip install -r requirements.txt
 Copy-Item .env.example .env   # then put your real API key in .env
 ```
 
+PDFs without a text layer are OCR'd, which needs [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki)
+on PATH (`winget install --id UB-Mannheim.TesseractOCR`, then add
+`C:\Program Files\Tesseract-OCR` to PATH; check with `tesseract --version`).
+Page text is cached in `data/cache/pdf_text/` (git-ignored).
+
 ## Run tests
 
 ```powershell
