@@ -43,6 +43,9 @@ No LangChain / LlamaIndex.
 1. "ambiguous" mixes two cases: the document contradicts itself vs. multiple
    configurations. Decide in Phase 3 whether gap detection needs to tell them apart.
 2. Dimensions sometimes include duplicates from the description text.
+3. A page whose text layer holds only headers/footers (>= MIN_TEXT_CHARS) but whose
+   specs are an image will skip OCR and lose the specs. Log the char count per page
+   so this is easy to spot.
 
 ## Decision log
 - 2026-11-29: Track 2 chosen; scope compressed to ~45h; v1 by 2027-02-21.
