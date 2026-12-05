@@ -23,7 +23,9 @@ from trade_compliance_agent.config import REPO_ROOT, ConfigError, get_settings
 from trade_compliance_agent.pdf_text import PdfReadError, read_pdf
 from trade_compliance_agent.schema import ProductExtraction, ProductRecord
 
-log = logging.getLogger(__name__)
+# Explicit name: under `python -m`, __name__ is "__main__", which would fall outside the
+# "trade_compliance_agent" logger that main() sets to INFO (token usage would be dropped).
+log = logging.getLogger("trade_compliance_agent.extract")
 
 TOOL_NAME = "record_product"
 MAX_TOKENS = 16000
