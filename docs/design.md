@@ -26,6 +26,9 @@ CUSMA rules-of-origin check, MCP server.
 2. Evidence quote must appear in the source document
    (Phase 4: matching must be fuzzy, not exact — OCR'd pages can contain
    small character errors, so an exact substring check would reject valid quotes)
+   Phase 4 also: the quote must support the value, not just exist in the document.
+   Seen in round 3: value "BVHPT-84" with quote "BAYVIEW COLLECTION - PICNIC TABLES"
+   (the quote is real text, but doesn't contain the code).
 3. Prompt-injection defense for fetched web content
 
 ## Data
