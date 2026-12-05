@@ -1,0 +1,133 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd.",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Modena Braille Bollard",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Braille Bollard",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "found",
+    "value": "MBB-37",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "MBB-37",
+        "page": 1
+      }
+    ]
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Bollard (street bollard with braille-inscribed flat top)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Braille Bollard was developed in response to a community request for more accessible streets and",
+        "page": 1
+      },
+      {
+        "quote": "Its flat top accommodates braille inscriptions for visually impaired pedestrians",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Accessible streets and intersections; flat top accommodates braille inscriptions for visually impaired pedestrians",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Its flat top accommodates braille inscriptions for visually impaired pedestrians",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "19 lb (9 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 19 Ib (9 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "Lumber body",
+      "material": {
+        "status": "found",
+        "value": "100% Recycled Plastic",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Lumber @ Walnut - 100% Recycled Plastic",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Metal",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal ® Yellow Green - Marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Length",
+      "value": "6 in (152 mm)",
+      "evidence": {
+        "quote": "Length 6 in (152 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Width",
+      "value": "6 in (152 mm)",
+      "evidence": {
+        "quote": "Total Width 6 in (152 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Height",
+      "value": "37 in (940 mm)",
+      "evidence": {
+        "quote": "Total Height 37 in (940 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/modena-braille-bollard.pdf"
+}

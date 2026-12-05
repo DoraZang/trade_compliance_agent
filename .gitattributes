@@ -1,0 +1,5 @@
+# Never convert line endings in binary files (a PDF with only ASCII bytes
+# would otherwise be treated as text and corrupted by CRLF conversion).
+*.pdf binary
+*.png binary
+*.jpg binary

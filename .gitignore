@@ -15,8 +15,13 @@ dist/
 # Large or real data (sample data in data/sample/ IS committed)
 data/raw/
 
+# Cached page text (text layer + OCR) per PDF; regenerated on demand
+data/cache/
+
 # Editor / OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+outputs/

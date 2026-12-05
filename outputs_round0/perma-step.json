@@ -1,0 +1,125 @@
+﻿{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishb2ne",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Wishb2ne",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Perma-Step",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Perma-Step",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Steps that drive into grade, a walkway that floats, a screen that closes a sightline, and a pad that stands in for a slab",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Steps that drive into grade, a walkway that floats, a screen that closes a sightline,",
+        "page": 1
+      },
+      {
+        "quote": "a pad that stands in for a slab.",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "materials": [
+    {
+      "component": "Lumber",
+      "material": {
+        "status": "ambiguous",
+        "value": null,
+        "candidates": [
+          "100% Recycled Plastic (Harbour Grey)",
+          "Marine-grade (New York Green)"
+        ],
+        "evidence": [
+          {
+            "quote": "Lumber lM Harbour Grey - 100% Recycled Plastic",
+            "page": 1
+          },
+          {
+            "quote": "New York Green - Marine-grade",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Metal",
+      "material": {
+        "status": "found",
+        "value": "aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal Ml aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Length",
+      "value": "74.5 in (1892 mm)",
+      "evidence": {
+        "quote": "Length 74.5 in (1892 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Width",
+      "value": "66.875 in (1699 mm)",
+      "evidence": {
+        "quote": "Total Width 66.875 in (1699 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Height",
+      "value": "15.875 in (403 mm)",
+      "evidence": {
+        "quote": "Total Height 15.875 in (403 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/perma-step.pdf"
+}

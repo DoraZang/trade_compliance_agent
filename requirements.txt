@@ -1,5 +1,10 @@
 anthropic
+pdfplumber
+pillow
+pydantic
+pytesseract
 pytest
+python-dotenv
 
 # Installs this project's own package (src/trade_compliance_agent) in editable mode
 -e .

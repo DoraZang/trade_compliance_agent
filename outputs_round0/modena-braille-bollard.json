@@ -1,0 +1,128 @@
+﻿{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Modena Braille Bollard",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Braille Bollard",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Bollard (braille bollard for street and intersection use)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Braille Bollard",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Accessible streets and intersections; flat top accommodates braille inscriptions for visually impaired pedestrians",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "developed in response to a community request for more accessible streets and intersections",
+        "page": 1
+      },
+      {
+        "quote": "Its flat top accommodates braille inscriptions for visually impaired pedestrians",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "19 Ib (9 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 19 Ib (9 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "lumber body",
+      "material": {
+        "status": "found",
+        "value": "100% Recycled Plastic (walnut finish)",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Lumber @ Walnut - 100% Recycled Plastic",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "metal component",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum (yellow green)",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal 庐 Yellow Green - Marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "length",
+      "value": "6 in (152 mm)",
+      "evidence": {
+        "quote": "Length 6 in (152 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total width",
+      "value": "6 in (152 mm)",
+      "evidence": {
+        "quote": "Total Width 6 in (152 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total height",
+      "value": "37 in (940 mm)",
+      "evidence": {
+        "quote": "Total Height 37 in (940 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/modena-braille-bollard.pdf"
+}

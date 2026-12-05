@@ -1,0 +1,140 @@
+﻿{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Bayview Hexagonal Picnic Table",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Bayview Hexagonal Picnic Table",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Picnic table (hexagonal, with three benches)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "A six-sided picnic table with three benches set around it, seating six.",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Outdoor picnic seating for six, with a port at the centre of the top for an umbrella",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "A six-sided picnic table with three benches set around it, seating six.",
+        "page": 1
+      },
+      {
+        "quote": "There is a port at the centre of the top for",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "307 lb (139 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 307 Ib (139 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "Lumber (tabletop and benches)",
+      "material": {
+        "status": "found",
+        "value": "100% Recycled Plastic",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Sand - 100% Recycled Plastic",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Metal (frame)",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Length",
+      "value": "74.75 in (1899 mm)",
+      "evidence": {
+        "quote": "Length 74.75 in (1899 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Height",
+      "value": "30.5 in (775 mm)",
+      "evidence": {
+        "quote": "Total Height 30.5 in (775 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Seat Height",
+      "value": "17.5 in (445 mm)",
+      "evidence": {
+        "quote": "Seat Height 17.5 in (445 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Depth",
+      "value": "11.5 in (292 mm)",
+      "evidence": {
+        "quote": "Total Depth 11.5 in (292 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Width",
+      "value": "84 in (2134 mm)",
+      "evidence": {
+        "quote": "Total Width 84 in (2134 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/bayview-hexagonal-picnic-table.pdf"
+}

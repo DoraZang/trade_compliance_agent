@@ -1,0 +1,141 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Modena Curved Top Waste Receptacle",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Curved Top Waste Receptacle",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "found",
+    "value": "MCTR-21",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "WASTE RECEPTACLES MCTR-21",
+        "page": 1
+      }
+    ]
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Waste receptacle",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Modena Curved Top Waste Receptacle",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Public waste collection (public service)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "decades of low-maintenance public service",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "157 lb (71 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "157 Ib (71 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "Slats",
+      "material": {
+        "status": "found",
+        "value": "Cedar (lumber)",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Lumber ™@ Cedar",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Frame",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal @ Sky Blue - Marine-grade aluminum",
+            "page": 1
+          },
+          {
+            "quote": "marine-grade aluminum frame",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Total height",
+      "value": "42 in (1067 mm)",
+      "evidence": {
+        "quote": "Total Height 42 in (1067 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total depth",
+      "value": "21 in (533 mm)",
+      "evidence": {
+        "quote": "Total Depth 21 in (533 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total width",
+      "value": "21.5 in (5646 mm)",
+      "evidence": {
+        "quote": "Total Width 21.5 in (5646 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Hole opening",
+      "value": "6 to 8 inch",
+      "evidence": {
+        "quote": "6 to 8 inch opening",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/modena-curved-top-waste-receptacle.pdf"
+}

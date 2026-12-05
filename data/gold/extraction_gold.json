@@ -1,0 +1,674 @@
+{
+  "_meta": {
+    "version": 1,
+    "created": "2026-12-05",
+    "labeled_by": "verified by Dora, 2026-12-05",
+    "manufacturer_for_all": "Wishbone (any output containing 'wishbone', case-insensitive, is correct; OCR garbage like 'Wishb2ne' is wrong)",
+    "manufacturer_keywords": [
+      "wishbone"
+    ],
+    "rules": [
+      "Spec table overrides marketing description when they conflict.",
+      "If the spec table does not fix a component's material and the sheet lists alternative materials, status is ambiguous.",
+      "Matching is by keywords (case-insensitive substring), so wording differences are not penalised.",
+      "Dimensions are compared as numbers; both in and mm must match (OCR digit errors count as wrong).",
+      "Weight value must match lb and kg numbers; 'Ib' for 'lb' is a formatting issue, scored separately.",
+      "Extra materials or dimensions in the output are not penalised in v1; missing or wrong ones are.",
+      "Not scored in v1: intended_use (subjective), colours, options, recycled content."
+    ]
+  },
+  "documents": [
+    {
+      "source_file": "data/raw/bayview-bench-bv-6.pdf",
+      "product_name": "Bayview Bench 6ft",
+      "model_code": "BV-6",
+      "product_type_keywords": [
+        "bench"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 133,
+        "kg": 60
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "recycled plastic"
+          ],
+          "note": "configured colour: Black (not scored)"
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Textured Silver (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 72,
+          "mm": 1829
+        },
+        {
+          "name": "total_height",
+          "in": 33,
+          "mm": 838
+        },
+        {
+          "name": "seat_height",
+          "in": 17.5,
+          "mm": 445
+        },
+        {
+          "name": "total_depth",
+          "in": 18.5,
+          "mm": 470
+        },
+        {
+          "name": "total_width",
+          "in": 26,
+          "mm": 660
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table.pdf",
+      "product_name": "Bayview Hexagonal Picnic Table",
+      "model_code": "BVHPT-84",
+      "product_type_keywords": [
+        "picnic table"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 307,
+        "kg": 139
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "recycled plastic"
+          ],
+          "note": "configured colour: Sand (not scored)"
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Moss Green (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 74.75,
+          "mm": 1899
+        },
+        {
+          "name": "total_height",
+          "in": 30.5,
+          "mm": 775
+        },
+        {
+          "name": "seat_height",
+          "in": 17.5,
+          "mm": 445
+        },
+        {
+          "name": "total_depth",
+          "in": 11.5,
+          "mm": 292
+        },
+        {
+          "name": "total_width",
+          "in": 84,
+          "mm": 2134
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table-all-options.pdf",
+      "product_name": "Bayview Hexagonal Picnic Table",
+      "model_code": "BVHPT-84",
+      "product_type_keywords": [
+        "picnic table"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 307,
+        "kg": 139
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "ambiguous",
+          "candidate_keywords": [
+            [
+              "recycled plastic"
+            ],
+            [
+              "wood",
+              "bamboo",
+              "cedar",
+              "accoya"
+            ]
+          ],
+          "note": "Spec table lists no lumber; options section offers recycled plastic AND natural wood."
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 74.75,
+          "mm": 1899
+        },
+        {
+          "name": "total_height",
+          "in": 30.5,
+          "mm": 775
+        },
+        {
+          "name": "seat_height",
+          "in": 17.5,
+          "mm": 445
+        },
+        {
+          "name": "total_depth",
+          "in": 11.5,
+          "mm": 292
+        },
+        {
+          "name": "total_width",
+          "in": 84,
+          "mm": 2134
+        }
+      ],
+      "test_purpose": "Gap detection: lumber material is not fixed."
+    },
+    {
+      "source_file": "data/raw/beselt-self-watering-round-planter.pdf",
+      "product_name": "Beselt Self Watering Round Planter",
+      "model_code": "BRSW-35",
+      "product_type_keywords": [
+        "planter"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 70,
+        "kg": 32
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Pastel Orange (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 35,
+          "mm": 889
+        },
+        {
+          "name": "total_width",
+          "in": 35,
+          "mm": 889
+        },
+        {
+          "name": "total_height",
+          "in": 21,
+          "mm": 533
+        }
+      ],
+      "note": "'Casting: Cast components' describes a process, not required as a material."
+    },
+    {
+      "source_file": "data/raw/modena-braille-bollard.pdf",
+      "product_name": "Modena Braille Bollard",
+      "model_code": "MBB-37",
+      "product_type_keywords": [
+        "bollard"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 19,
+        "kg": 9
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top",
+            "body"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "recycled plastic"
+          ],
+          "note": "configured colour: Walnut (not scored)"
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Yellow Green (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 6,
+          "mm": 152
+        },
+        {
+          "name": "total_width",
+          "in": 6,
+          "mm": 152
+        },
+        {
+          "name": "total_height",
+          "in": 37,
+          "mm": 940
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/modena-curved-top-waste-receptacle.pdf",
+      "product_name": "Modena Curved Top Waste Receptacle",
+      "model_code": "MCTR-21",
+      "product_type_keywords": [
+        "waste receptacle",
+        "receptacle"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 157,
+        "kg": 71
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "cedar"
+          ],
+          "accept_also": {
+            "status": "ambiguous",
+            "candidate_keywords": [
+              [
+                "cedar"
+              ],
+              [
+                "recycled plastic"
+              ]
+            ]
+          },
+          "note": "Spec table says Cedar; description's '95 percent recycled-plastic slats' is generic family copy. Spec table wins. 'recycled plastic, found' is WRONG."
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Sky Blue (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "total_height",
+          "in": 42,
+          "mm": 1067
+        },
+        {
+          "name": "total_depth",
+          "in": 21,
+          "mm": 533
+        },
+        {
+          "name": "total_width",
+          "in": 21.5,
+          "mm": 546
+        }
+      ],
+      "test_purpose": "Conflict between spec table and description."
+    },
+    {
+      "source_file": "data/raw/perma-step.pdf",
+      "product_name": "Perma-Step",
+      "model_code": "PP-STEP",
+      "product_type_keywords": [
+        "step"
+      ],
+      "weight": {
+        "status": "not_stated"
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "recycled plastic"
+          ],
+          "note": "configured colour: Harbour Grey (not scored)"
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: New York Green (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 74.5,
+          "mm": 1892
+        },
+        {
+          "name": "total_width",
+          "in": 66.875,
+          "mm": 1699
+        },
+        {
+          "name": "total_height",
+          "in": 15.875,
+          "mm": 403
+        }
+      ],
+      "test_purpose": "No weight on the sheet: weight must be not_stated."
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table.pdf",
+      "product_name": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+      "model_code": "RPTFS-6-SRC",
+      "product_type_keywords": [
+        "picnic table"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 521,
+        "kg": 236
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "recycled plastic"
+          ],
+          "note": "configured colour: Redwood (not scored)"
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Hot Pink (not scored)"
+        },
+        {
+          "component_keywords": [
+            "roof"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ]
+        },
+        {
+          "component_keywords": [
+            "panel"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "polycarbonate"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "total_width",
+          "in": 89,
+          "mm": 2261
+        },
+        {
+          "name": "length",
+          "in": 89.125,
+          "mm": 2264
+        },
+        {
+          "name": "total_height",
+          "in": 106.5,
+          "mm": 2705
+        },
+        {
+          "name": "seat_height",
+          "in": 30.375,
+          "mm": 772
+        }
+      ]
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table-all-options.pdf",
+      "product_name": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+      "model_code": "RPTFS-6-SRC",
+      "product_type_keywords": [
+        "picnic table"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 521,
+        "kg": 236
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "lumber",
+            "slat",
+            "seat",
+            "top"
+          ],
+          "status": "ambiguous",
+          "candidate_keywords": [
+            [
+              "recycled plastic"
+            ],
+            [
+              "wood",
+              "bamboo",
+              "cedar",
+              "accoya"
+            ]
+          ],
+          "note": "Spec table lists no lumber; options section offers recycled plastic AND natural wood."
+        },
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ]
+        },
+        {
+          "component_keywords": [
+            "roof"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ]
+        },
+        {
+          "component_keywords": [
+            "panel"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "polycarbonate"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "total_width",
+          "in": 89,
+          "mm": 2261
+        },
+        {
+          "name": "length",
+          "in": 89.125,
+          "mm": 2264
+        },
+        {
+          "name": "total_height",
+          "in": 106.5,
+          "mm": 2705
+        },
+        {
+          "name": "seat_height",
+          "in": 30.375,
+          "mm": 772
+        }
+      ],
+      "test_purpose": "Gap detection: lumber material is not fixed."
+    },
+    {
+      "source_file": "data/raw/spiral-bike-rack-sbrp-7.pdf",
+      "product_name": "Spiral Bike Rack - 7 Spaces",
+      "model_code": "SBRP-7",
+      "product_type_keywords": [
+        "bike rack",
+        "bicycle rack"
+      ],
+      "weight": {
+        "status": "found",
+        "lb": 55,
+        "kg": 25
+      },
+      "materials": [
+        {
+          "component_keywords": [
+            "metal",
+            "frame",
+            "aluminum"
+          ],
+          "status": "found",
+          "material_keywords": [
+            "aluminum"
+          ],
+          "note": "configured colour: Night Blue (not scored)"
+        }
+      ],
+      "dimensions": [
+        {
+          "name": "length",
+          "in": 65,
+          "mm": 1651
+        },
+        {
+          "name": "total_width",
+          "in": 34.5,
+          "mm": 876
+        },
+        {
+          "name": "total_height",
+          "in": 32,
+          "mm": 813
+        }
+      ],
+      "note": "Powder coat is a finish, not a component material; listing it is not an error."
+    }
+  ]
+}
