@@ -84,15 +84,19 @@ No LangChain / LlamaIndex.
   large white letters brighten the blurred background), so Veritas must confirm
   it generalizes. (2) Some added lines are partly garbled (e.g. "Wishbene Le ERE
   Sct e REQUESTED NOV 2026"); no word-confidence filter for now.
+- 2026-12-05: Schema edge cases, decided while writing tests/test_schema.py:
+  (1) status "found" with an empty or whitespace-only value is invalid;
+  (2) status "ambiguous" requires distinct candidates (compared ignoring case and
+  surrounding spaces). All 90 saved outputs from rounds 0-3 still validate.
 
 Schema (Pydantic, in src/trade_compliance_agent/schema.py):
 - Evidence: quote (verbatim from source), page (int)
 - Field: status Literal["found","not_stated","ambiguous"], value: str | None,
   candidates: list[str], evidence: list[Evidence]
   Validator rules:
-    found → value required, candidates empty, evidence >= 1
+    found → value required and non-blank, candidates empty, evidence >= 1
     not_stated → value None, candidates empty, evidence empty
-    ambiguous → value None, candidates >= 2, evidence >= 1
+    ambiguous → value None, candidates >= 2 and distinct, evidence >= 1
 - MaterialComponent: component: str, material: Field
 - Dimension: name: str, value: str (as written in source), evidence: Evidence
 - ProductRecord: source_file (set by code, not LLM), manufacturer, product_name,

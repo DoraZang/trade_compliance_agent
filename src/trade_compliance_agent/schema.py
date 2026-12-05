@@ -51,6 +51,8 @@ class ExtractedField(_StrictModel):
         if self.status == "found":
             if self.value is None:
                 raise ValueError("status='found' requires a non-null value")
+            if not self.value.strip():
+                raise ValueError(f"status='found' requires a non-empty value (got {self.value!r})")
             if n_cand != 0:
                 raise ValueError(f"status='found' requires empty candidates (got {n_cand})")
             if n_ev < 1:
@@ -69,6 +71,9 @@ class ExtractedField(_StrictModel):
                 raise ValueError(f"status='ambiguous' requires value=null (got {self.value!r})")
             if n_cand < 2:
                 raise ValueError(f"status='ambiguous' requires at least 2 candidates (got {n_cand})")
+            # Compared ignoring case and surrounding spaces: "Cedar" and "cedar " are one value.
+            if len({c.strip().casefold() for c in self.candidates}) != n_cand:
+                raise ValueError(f"status='ambiguous' requires distinct candidates (got {self.candidates!r})")
             if n_ev < 1:
                 raise ValueError("status='ambiguous' requires at least 1 evidence item (got 0)")
 
