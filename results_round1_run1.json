@@ -1,0 +1,1436 @@
+{
+  "gold": "data/gold/extraction_gold.json",
+  "labeled_by": "verified by Dora, 2026-12-05",
+  "documents": [
+    {
+      "source_file": "data/raw/bayview-bench-bv-6.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Bayview Bench 6ft",
+          "got": "'Bayview Bench 6ft'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "BV-6",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "bench",
+          "got": "'Bench'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "133 lb / 60 kg",
+          "got": "'133 lb (60 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "found: recycled plastic",
+          "got": "lumber: 'Black - 100% Recycled Plastic'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "metal: 'Marine-grade aluminum, textured silver'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "72 in / 1829 mm",
+          "got": "length: '72 in (1829 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "33 in / 838 mm",
+          "got": "total height: '33 in (838 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "verdict": "correct",
+          "expected": "17.5 in / 445 mm",
+          "got": "seat height: '17.5 in (445 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "verdict": "correct",
+          "expected": "18.5 in / 470 mm",
+          "got": "total depth: '18.5 in (470 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "26 in / 660 mm",
+          "got": "total width: '26 in (660 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 2,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 5,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Bayview Hexagonal Picnic Table",
+          "got": "'Bayview Hexagonal Picnic Table'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "BVHPT-84",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "picnic table",
+          "got": "'Picnic table'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "307 lb / 139 kg",
+          "got": "'307 lb (139 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "found: recycled plastic",
+          "got": "Lumber: '100% Recycled Plastic (Sand colour)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Metal: 'Marine-grade aluminum (Moss Green)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "74.75 in / 1899 mm",
+          "got": "Length: '74.75 in (1899 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "30.5 in / 775 mm",
+          "got": "Total Height: '30.5 in (775 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "verdict": "correct",
+          "expected": "17.5 in / 445 mm",
+          "got": "Seat Height: '17.5 in (445 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "verdict": "correct",
+          "expected": "11.5 in / 292 mm",
+          "got": "Total Depth: '11.5 in (292 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "84 in / 2134 mm",
+          "got": "Total Width: '84 in (2134 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 2,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 5,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/bayview-hexagonal-picnic-table-all-options.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Bayview Hexagonal Picnic Table",
+          "got": "'Bayview Hexagonal Picnic Table'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "BVHPT-84",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "picnic table",
+          "got": "'Picnic table'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "307 lb / 139 kg",
+          "got": "'307 lb (139 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "missing",
+          "expected": "ambiguous: [recycled plastic] + [wood|bamboo|cedar|accoya]",
+          "got": "(no matching component)",
+          "note": "",
+          "not_in_page_text": false
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Table (metal): 'Marine-grade aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "74.75 in / 1899 mm",
+          "got": "Length: '74.75 in (1899 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "30.5 in / 775 mm",
+          "got": "Total Height: '30.5 in (775 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "verdict": "correct",
+          "expected": "17.5 in / 445 mm",
+          "got": "Seat Height: '17.5 in (445 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "verdict": "correct",
+          "expected": "11.5 in / 292 mm",
+          "got": "Total Depth: '11.5 in (292 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "84 in / 2134 mm",
+          "got": "Total Width: '84 in (2134 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 1
+        },
+        "dimensions": {
+          "correct": 5,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/beselt-self-watering-round-planter.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd.'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Beselt Self Watering Round Planter",
+          "got": "'Beselt Self Watering Round Planter'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "correct",
+          "expected": "BRSW-35",
+          "got": "'BRSW-35'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "planter",
+          "got": "'Round self-watering planter'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "70 lb / 32 kg",
+          "got": "'70 lb (32 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "body: 'Marine-grade aluminum, powder-coated, Metal Pastel Orange'",
+          "note": "matched by material; component named 'body'",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "35 in / 889 mm",
+          "got": "length: '35 in (889 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "35 in / 889 mm",
+          "got": "total width: '35 in (889 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "wrong",
+          "expected": "21 in / 533 mm",
+          "got": "total height: '21 in (633 mm)'",
+          "note": "",
+          "not_in_page_text": true
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 2,
+          "wrong": 1,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/modena-braille-bollard.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd.'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Modena Braille Bollard",
+          "got": "'Modena Braille Bollard'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "MBB-37",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "bollard",
+          "got": "'Bollard'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "19 lb / 9 kg",
+          "got": "'19 lb (9 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "found: recycled plastic",
+          "got": "Lumber (body): '100% Recycled Plastic'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Metal: 'Marine-grade aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "6 in / 152 mm",
+          "got": "Length: '6 in (152 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "6 in / 152 mm",
+          "got": "Total Width: '6 in (152 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "37 in / 940 mm",
+          "got": "Total Height: '37 in (940 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 2,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 3,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/modena-curved-top-waste-receptacle.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Modena Curved Top Waste Receptacle",
+          "got": "'Modena Curved Top Waste Receptacle'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "MCTR-21",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "waste receptacle|receptacle",
+          "got": "'Waste receptacle'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "157 lb / 71 kg",
+          "got": "'157 lb (71 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "found: cedar (or ambiguous: [cedar] + [recycled plastic])",
+          "got": "slats: 'Lumber (Cedar)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "frame: 'Marine-grade aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "42 in / 1067 mm",
+          "got": "total height: '42 in (1067 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_depth",
+          "verdict": "correct",
+          "expected": "21 in / 533 mm",
+          "got": "total depth: '21 in (533 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "wrong",
+          "expected": "21.5 in / 546 mm",
+          "got": "total width: '21.5 in (5646 mm)'",
+          "note": "",
+          "not_in_page_text": true
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 2,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 2,
+          "wrong": 1,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/perma-step.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Perma-Step",
+          "got": "'Perma-Step'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "PP-STEP",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "wrong",
+          "expected": "step",
+          "got": "ambiguous: Steps | Walkway | Screen | Pad",
+          "note": "over-hedged: output ambiguous, gold found",
+          "not_in_page_text": false
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "not_stated",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "wrong",
+          "expected": "found: recycled plastic",
+          "got": "Lumber: ambiguous: 100% Recycled Plastic | Marine-grade",
+          "note": "over-hedged: output ambiguous, gold found",
+          "not_in_page_text": false
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Metal: 'aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "74.5 in / 1892 mm",
+          "got": "Length: '74.5 in (1892 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "66.875 in / 1699 mm",
+          "got": "Total Width: '66.875 in (1699 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "15.875 in / 403 mm",
+          "got": "Total Height: '15.875 in (403 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 0,
+          "wrong": 1,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 1,
+          "wrong": 1,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 3,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+          "got": "'Rutherford Heavy Duty Picnic Table with Shade and Rain Cover'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "RPTFS-6-SRC",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "picnic table",
+          "got": "'Picnic table with peaked roof and shade/rain cover'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "521 lb / 236 kg",
+          "got": "'521 lb (236 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "found: recycled plastic",
+          "got": "lumber (table/seating): '100% Recycled Plastic'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "metal (frame): 'Marine-grade aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "roof",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "roof: 'Aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "panel",
+          "verdict": "correct",
+          "expected": "found: polycarbonate",
+          "got": "roof panels: 'UV-stabilized Suntuf polycarbonate'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "89 in / 2261 mm",
+          "got": "Total Width: '89 in (2261 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "89.125 in / 2264 mm",
+          "got": "Length: '89.125 in (2264 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "106.5 in / 2705 mm",
+          "got": "Total Height: '106.5 in (2705 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "verdict": "correct",
+          "expected": "30.375 in / 772 mm",
+          "got": "Seat Height: '30.375 in (772 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 4,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 4,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/rutherford-covered-picnic-table-all-options.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone Ltd'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+          "got": "'Rutherford Heavy Duty Picnic Table with Shade and Rain Cover'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "correct",
+          "expected": "RPTFS-6-SRC",
+          "got": "'RPTFS-6-SRC'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "picnic table",
+          "got": "'Picnic table with peaked roof and polycarbonate panels (covered)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "521 lb / 236 kg",
+          "got": "'521 lb (236 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "lumber",
+          "verdict": "correct",
+          "expected": "ambiguous: [recycled plastic] + [wood|bamboo|cedar|accoya]",
+          "got": "Seating and tabletop: ambiguous: 100% recycled plastic lumber | Natural wood alternative",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Metal (frame/structure): 'Marine-grade aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "roof",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Roof: 'Aluminum'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "panel",
+          "verdict": "correct",
+          "expected": "found: polycarbonate",
+          "got": "Roof panels: 'UV-stabilized Suntuf polycarbonate'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "89 in / 2261 mm",
+          "got": "Total width: '89 in (2261 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "89.125 in / 2264 mm",
+          "got": "Length: '89.125 in (2264 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "106.5 in / 2705 mm",
+          "got": "Total height: '106.5 in (2705 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "seat_height",
+          "verdict": "correct",
+          "expected": "30.375 in / 772 mm",
+          "got": "Seat height: '30.375 in (772 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 4,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 4,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "source_file": "data/raw/spiral-bike-rack-sbrp-7.pdf",
+      "has_output": true,
+      "ib_issue": false,
+      "items": [
+        {
+          "field": "manufacturer",
+          "label": "manufacturer",
+          "verdict": "correct",
+          "expected": "wishbone",
+          "got": "'Wishbone'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "product_name",
+          "label": "product_name",
+          "verdict": "correct",
+          "expected": "Spiral Bike Rack - 7 Spaces",
+          "got": "'Spiral Bike Rack - 7 Spaces'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "model_code",
+          "label": "model_code",
+          "verdict": "missing",
+          "expected": "SBRP-7",
+          "got": "not_stated",
+          "note": "",
+          "not_in_page_text": true
+        },
+        {
+          "field": "product_type",
+          "label": "product_type",
+          "verdict": "correct",
+          "expected": "bike rack|bicycle rack",
+          "got": "'Bike rack'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "weight",
+          "label": "weight",
+          "verdict": "correct",
+          "expected": "55 lb / 25 kg",
+          "got": "'55 lb (25 kg)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "materials",
+          "label": "metal",
+          "verdict": "correct",
+          "expected": "found: aluminum",
+          "got": "Rack body: 'Marine-grade aluminum'",
+          "note": "matched by material; component named 'Rack body'",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "length",
+          "verdict": "correct",
+          "expected": "65 in / 1651 mm",
+          "got": "length: '65 in (1651 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_width",
+          "verdict": "correct",
+          "expected": "34.5 in / 876 mm",
+          "got": "total width: '34.5 in (876 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        },
+        {
+          "field": "dimensions",
+          "label": "total_height",
+          "verdict": "correct",
+          "expected": "32 in / 813 mm",
+          "got": "total height: '32 in (813 mm)'",
+          "note": "",
+          "not_in_page_text": null
+        }
+      ],
+      "counts": {
+        "manufacturer": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "product_name": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "model_code": {
+          "correct": 0,
+          "wrong": 0,
+          "missing": 1
+        },
+        "product_type": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "weight": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "materials": {
+          "correct": 1,
+          "wrong": 0,
+          "missing": 0
+        },
+        "dimensions": {
+          "correct": 3,
+          "wrong": 0,
+          "missing": 0
+        }
+      }
+    }
+  ]
+}

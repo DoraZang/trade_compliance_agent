@@ -1,0 +1,140 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Bayview Bench 6ft",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Bayview Bench 6ft",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Bench",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "The Bayview Bench combines the functionality of a standard bench",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Seating; the broad leg is purpose-designed for commemorative plaques",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "exceptionally comfortable seat",
+        "page": 1
+      },
+      {
+        "quote": "the broad leg is purpose-designed for commemorative plaques",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "133 lb (60 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 133 Ib (60 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "lumber",
+      "material": {
+        "status": "found",
+        "value": "Black - 100% Recycled Plastic",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Lumber @ Black - 100% Recycled Plastic",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "metal",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum, textured silver",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal Textured Silver - Marine-grade",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "length",
+      "value": "72 in (1829 mm)",
+      "evidence": {
+        "quote": "Length 72 in (1829 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total height",
+      "value": "33 in (838 mm)",
+      "evidence": {
+        "quote": "Total Height 33 in (838 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "seat height",
+      "value": "17.5 in (445 mm)",
+      "evidence": {
+        "quote": "Seat Height 17.5 in (445 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total depth",
+      "value": "18.5 in (470 mm)",
+      "evidence": {
+        "quote": "Total Depth 18.5 in (470 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total width",
+      "value": "26 in (660 mm)",
+      "evidence": {
+        "quote": "Total Width 26 in (660 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/bayview-bench-bv-6.pdf"
+}
