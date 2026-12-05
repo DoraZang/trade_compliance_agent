@@ -1,0 +1,146 @@
+{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone Ltd",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "sales@wishboneltd.com",
+        "page": 1
+      },
+      {
+        "quote": "#210-27090 Gloucester Way, Langley, BC CANADA V4W 3Y5",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Picnic table with shade and rain cover",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Rutherford Heavy Duty Picnic Table with Shade and Rain Cover",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Six-person seating with integrated shelter",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Six-person seating, marine-grade build, and integrated shelter in",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "521 lb (236 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 521 Ib (236 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "Lumber",
+      "material": {
+        "status": "found",
+        "value": "Redwood - 100% Recycled Plastic",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Lumber ™® Redwood - 100% Recycled Plastic",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Metal",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal ® Hot Pink - Marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "Roof panels (rain cover)",
+      "material": {
+        "status": "found",
+        "value": "UV-stabilized Suntuf polycarbonate panels",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "UV-stabilized Suntuf polycarbonate panels in Clear or Solar Grey",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "Total Width",
+      "value": "89 in (2261 mm)",
+      "evidence": {
+        "quote": "Total Width 89 in (2261 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Length",
+      "value": "89.125 in (2264 mm)",
+      "evidence": {
+        "quote": "Length 89.125 in (2264 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Total Height",
+      "value": "106.5 in (2705 mm)",
+      "evidence": {
+        "quote": "Total Height 106.5 in (2705 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "Seat Height",
+      "value": "30.375 in (772 mm)",
+      "evidence": {
+        "quote": "Seat Height 30.375 in (772 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/rutherford-covered-picnic-table.pdf"
+}
