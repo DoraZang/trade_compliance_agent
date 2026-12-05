@@ -1,0 +1,128 @@
+﻿{
+  "manufacturer": {
+    "status": "found",
+    "value": "Wishbone",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "one of Wishbone's longest-running designs",
+        "page": 1
+      }
+    ]
+  },
+  "product_name": {
+    "status": "found",
+    "value": "Spiral Bike Rack - 7 Spaces",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Spiral Bike Rack - 7 Spaces",
+        "page": 1
+      }
+    ]
+  },
+  "model_code": {
+    "status": "not_stated",
+    "value": null,
+    "candidates": [],
+    "evidence": []
+  },
+  "product_type": {
+    "status": "found",
+    "value": "Bike rack",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "The Spiral Bike Rack is one of Wishbone's longest-running designs",
+        "page": 1
+      }
+    ]
+  },
+  "intended_use": {
+    "status": "found",
+    "value": "Bicycle parking for locations from a side-door entrance to a busy transit stop",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "handle anything from a side-door entrance to a busy transit stop",
+        "page": 1
+      }
+    ]
+  },
+  "weight": {
+    "status": "found",
+    "value": "55 Ib (25 kg)",
+    "candidates": [],
+    "evidence": [
+      {
+        "quote": "Weight 55 Ib (25 kg)",
+        "page": 1
+      }
+    ]
+  },
+  "materials": [
+    {
+      "component": "overall construction",
+      "material": {
+        "status": "found",
+        "value": "Marine-grade aluminum",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "Metal Bi Night Blue - Marine-grade aluminum",
+            "page": 1
+          },
+          {
+            "quote": "all built from corrosion-resistant marine-grade aluminum",
+            "page": 1
+          }
+        ]
+      }
+    },
+    {
+      "component": "finish",
+      "material": {
+        "status": "found",
+        "value": "Five-stage powder coat (Night Blue)",
+        "candidates": [],
+        "evidence": [
+          {
+            "quote": "a five-stage powder coat",
+            "page": 1
+          },
+          {
+            "quote": "Metal Bi Night Blue",
+            "page": 1
+          }
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "length",
+      "value": "65 in (1651 mm)",
+      "evidence": {
+        "quote": "Length 65 in (1651 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total width",
+      "value": "34.5 in (876 mm)",
+      "evidence": {
+        "quote": "Total Width 34.5 in (876 mm)",
+        "page": 1
+      }
+    },
+    {
+      "name": "total height",
+      "value": "32 in (813 mm)",
+      "evidence": {
+        "quote": "Total Height 32 in (813 mm)",
+        "page": 1
+      }
+    }
+  ],
+  "source_file": "data/raw/spiral-bike-rack-sbrp-7.pdf"
+}

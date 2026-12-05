@@ -58,6 +58,9 @@ No LangChain / LlamaIndex.
 - 2026-11-30: All collected manufacturer PDFs are image-only. PDF reading =
   pdfplumber first, Tesseract OCR fallback for pages with no text.
   Consequence: evidence matching (guardrail 2) must be fuzzy.
+- 2026-12-05: Prompt rules in round 1 were written from errors on the 10 Wishbone
+  docs, so these docs are now a dev set. Veritas (January) is the held-out test
+  for whether the rules generalize.
 
 Schema (Pydantic, in src/trade_compliance_agent/schema.py):
 - Evidence: quote (verbatim from source), page (int)

@@ -2,7 +2,7 @@
   "_meta": {
     "version": 1,
     "created": "2026-12-05",
-    "labeled_by": "Claude draft from the PDFs; to be verified by Dora",
+    "labeled_by": "verified by Dora, 2026-12-05",
     "manufacturer_for_all": "Wishbone (any output containing 'wishbone', case-insensitive, is correct; OCR garbage like 'Wishb2ne' is wrong)",
     "manufacturer_keywords": [
       "wishbone"

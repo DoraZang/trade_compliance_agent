@@ -453,6 +453,13 @@ def print_report(results: list[DocResult], gold_path: Path, meta: dict) -> None:
     print("\n".join(_table([(f, totals[f]) for f in FIELDS] + [("ALL", overall)], with_accuracy=True)))
     print()
 
+    all_materials_ok = sum(
+        1 for r in results
+        if r.counts("materials")["correct"] > 0
+        and r.counts("materials")["wrong"] == 0 and r.counts("materials")["missing"] == 0
+    )
+    print(f"Documents with all materials correct: {all_materials_ok} / {len(results)}")
+
     weights_found = sum(
         1 for r in results for i in r.items if i.field == "weight" and i.got not in ("not_stated", "(no output file)")
     )
