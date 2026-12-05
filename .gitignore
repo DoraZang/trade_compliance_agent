@@ -23,3 +23,5 @@ data/cache/
 .idea/
 .DS_Store
 Thumbs.db
+
+outputs/
